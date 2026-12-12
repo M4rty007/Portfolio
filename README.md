@@ -8,8 +8,6 @@ Computer Engineering · Linux · Cybersecurity
 
 [Live demo](https://pedrolinux-portfolio.vercel.app/) · [GitHub](https://github.com/M4rty007)
 
-<img src="./screenshots/"1. Home.png"" alt="Portfolio desktop home page" width="100%" />
-
 </div>
 
 ## `01 / Overview`
