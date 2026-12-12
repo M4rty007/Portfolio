@@ -4,6 +4,13 @@ export const contacts = [
   { label: 'Email', detail: 'sliminholima@gmail.com', href: 'mailto:sliminholima@gmail.com', icon: 'mail' },
 ]
 
+export const college = {
+  university: { en: 'Ceuma University', pt: 'Universidade Ceuma' },
+  hub: 'Oxigeni Hub',
+  semester: { en: '2nd semester', pt: '2º Período' },
+  years: '2026–2029',
+}
+
 export const technologies = [
   { name: 'Lua', icon: 'lua', category: { en: 'Scripting', pt: 'Scripts' } },
   { name: 'Python', icon: 'python', category: { en: 'Programming', pt: 'Programação' } },
@@ -52,9 +59,10 @@ export const pages = [
 
 export const copy = {
   en: {
-    role: 'Cybersecurity Manager',
+    role: 'Computer Engineering Student',
     about: 'Who I Am',
     bio: 'I’m a Computer Engineering student who likes to understand how things work under the hood. I’m building my technical skills with the goal of working in cybersecurity.',
+    courseDuration: 'Course duration',
     stack: 'Technology Stack',
     contact: 'Feel free to get in touch by email or find me on GitHub and LinkedIn.',
     openProject: 'View project',
@@ -70,9 +78,10 @@ export const copy = {
     portfolio: 'Portfolio',
   },
   pt: {
-    role: 'Gerente de Cibersegurança',
+    role: 'Estudante de Eng. da Computação',
     about: 'Quem sou eu',
     bio: 'Sou estudante de Engenharia da Computação e gosto de entender como as coisas funcionam por dentro. Estou desenvolvendo minhas habilidades técnicas com o objetivo de trabalhar com cibersegurança.',
+    courseDuration: 'Tempo de curso',
     stack: 'Tecnologias',
     contact: 'Fique à vontade para entrar em contato por e-mail ou me encontrar no GitHub e no LinkedIn.',
     openProject: 'Ver projeto',
