@@ -52,7 +52,7 @@ The following screenshots show the desktop and mobile versions of each section.
 <br />
 <table>
 <tr><th>Desktop</th><th>Mobile</th></tr>
-<tr><td width="75%"><img src="docs/screenshots/about-me-desktop.webp" alt="About Me on desktop" width="100%" /></td><td width="25%"><img src="docs/screenshots/about-me-mobile.webp" alt="About Me on mobile" width="100%" /></td></tr>
+<tr><td width="75%"><img src="screenshots/2. About Me.png" alt="About Me on desktop" width="100%" /></td><td width="25%"><img src="screenshots/2. About Me Mobile.jpeg" alt="About Me on mobile" width="100%" /></td></tr>
 </table>
 </details>
 
@@ -61,7 +61,7 @@ The following screenshots show the desktop and mobile versions of each section.
 <br />
 <table>
 <tr><th>Desktop</th><th>Mobile</th></tr>
-<tr><td width="75%"><img src="docs/screenshots/technologies-desktop.webp" alt="Technologies on desktop" width="100%" /></td><td width="25%"><img src="docs/screenshots/technologies-mobile.webp" alt="Technologies on mobile" width="100%" /></td></tr>
+<tr><td width="75%"><img src="screenshots/3. Technologies.png" alt="Technologies on desktop" width="100%" /></td><td width="25%"><img src="screenshots/3. Technologies Mobile.jpeg" alt="Technologies on mobile" width="100%" /></td></tr>
 </table>
 </details>
 
@@ -70,7 +70,7 @@ The following screenshots show the desktop and mobile versions of each section.
 <br />
 <table>
 <tr><th>Desktop</th><th>Mobile</th></tr>
-<tr><td width="75%"><img src="docs/screenshots/projects-desktop.webp" alt="Projects on desktop" width="100%" /></td><td width="25%"><img src="docs/screenshots/projects-mobile.webp" alt="Projects on mobile" width="100%" /></td></tr>
+<tr><td width="75%"><img src="screenshots/4. Projects.png" alt="Projects on desktop" width="100%" /></td><td width="25%"><img src="screenshots/4. Projects Mobile.jpeg" alt="Projects on mobile" width="100%" /></td></tr>
 </table>
 </details>
 
@@ -79,7 +79,7 @@ The following screenshots show the desktop and mobile versions of each section.
 <br />
 <table>
 <tr><th>Desktop</th><th>Mobile</th></tr>
-<tr><td width="75%"><img src="docs/screenshots/contacts-desktop.webp" alt="Contacts on desktop" width="100%" /></td><td width="25%"><img src="docs/screenshots/contacts-mobile.webp" alt="Contacts on mobile" width="100%" /></td></tr>
+<tr><td width="75%"><img src="screenshots/5. Contacts.png" alt="Contacts on desktop" width="100%" /></td><td width="25%"><img src="screenshots/5. Contacts.png" alt="Contacts on mobile" width="100%" /></td></tr>
 </table>
 </details>
 
