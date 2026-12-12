@@ -43,7 +43,7 @@ The following screenshots show the desktop and mobile versions of each section.
 <br />
 <table>
 <tr><th>Desktop</th><th>Mobile</th></tr>
-<tr><td width="75%"><img src="docs/screenshots/home-desktop.webp" alt="Home on desktop" width="100%" /></td><td width="25%"><img src="docs/screenshots/home-mobile.webp" alt="Home on mobile" width="100%" /></td></tr>
+<tr><td width="75%"><img src="screenshots/1. Home.png" alt="Home on desktop" width="100%" /></td><td width="25%"><img src="screenshots/1. Home Mobile.jpeg" alt="Home on mobile" width="100%" /></td></tr>
 </table>
 </details>
 
