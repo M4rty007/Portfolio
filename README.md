@@ -79,7 +79,7 @@ The following screenshots show the desktop and mobile versions of each section.
 <br />
 <table>
 <tr><th>Desktop</th><th>Mobile</th></tr>
-<tr><td width="75%"><img src="screenshots/5. Contacts.png" alt="Contacts on desktop" width="100%" /></td><td width="25%"><img src="screenshots/5. Contacts.png" alt="Contacts on mobile" width="100%" /></td></tr>
+<tr><td width="75%"><img src="screenshots/5. Contacts.png" alt="Contacts on desktop" width="100%" /></td><td width="25%"><img src="screenshots/5. Contacts Mobile.jpeg" alt="Contacts on mobile" width="100%" /></td></tr>
 </table>
 </details>
 
