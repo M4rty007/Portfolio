@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1{fill:#1a1a1a}
+      .cls-2{fill:none;stroke:#e6e6e6;stroke-width:2;stroke-miterlimit:10}
+      .cls-3{fill:none;stroke:#e6e6e6;stroke-width:3;stroke-linecap:round;stroke-miterlimit:10}
+      .cls-4{fill:none;stroke:#e6e6e6;stroke-width:2;stroke-linecap:round;stroke-miterlimit:10}
+      .cls-5{font-family:&apos;JetBrains Mono&apos;, monospace;font-size:12px;fill:#e6e6e6}
+      .cls-6{font-family:&apos;JetBrainsMono Nerd Font&apos;, monospace;font-size:12px;font-weight:600;fill:#e6e6e6}
+      .cls-7{font-family:&apos;JetBrainsMono Nerd Font&apos;, monospace;font-size:12px;font-weight:200;font-style:italic;fill:#e6e6e6}
+      .cls-8{fill:none;stroke:#e6e6e6;stroke-linecap:round;stroke-linejoin:round}
+      .cls-9{fill:none;stroke:#e6e6e6;stroke-miterlimit:10}
+      .cls-10{fill:#262626;stroke:#e6e6e6;stroke-miterlimit:10}
+      .cls-11{fill:#e6e6e6}
+      .cls-12{font-family:&apos;JetBrainsMono Nerd Font&apos;, monospace;font-size:12px;fill:#e6e6e6}
+      .cls-13{fill:none;stroke:#cccccc;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+      .cls-14{font-family:&apos;JetBrainsMono Nerd Font&apos;, monospace;font-size:12px;font-weight:bold;fill:#cccccc}
+    </style>
+  </defs>
+  <title>Home</title>
+  <g id="Background">
+    <rect id="Background-2" data-name="Background" x="0" y="0" width="1920" height="1080" class="cls-1"/>
+  </g>
+  <g id="Outerlayer">
+    <path d="M37.382 33 L1881.618 33 C1883.486 33 1885 34.514 1885 36.382 L1885 1076.618 C1885 1078.486 1883.486 1080 1881.618 1080 L37.382 1080 C35.514 1080 34 1078.486 34 1076.618 L34 36.382 C34 34.514 35.514 33 37.382 33 Z" class="cls-2"/>
+    <line x1="64.337" y1="497.5" x2="92.929" y2="497.5" class="cls-3"/>
+    <line x1="64.337" y1="540" x2="78.633" y2="540" class="cls-4"/>
+    <line x1="64.337" y1="519" x2="78.633" y2="519" class="cls-4"/>
+    <line x1="64.337" y1="582" x2="78.633" y2="582" class="cls-4"/>
+    <line x1="64.337" y1="561" x2="78.633" y2="561" class="cls-4"/>
+    <text transform="matrix(1.394 0 0 1.394 108.77 503.521)" x="0" y="0" xml:space="preserve" class="cls-5"><tspan x="0" y="0">Home</tspan></text>
+  </g>
+  <g id="Content_Home" data-name="Content Home">
+    <text transform="matrix(8.181 0 0 8.181 259.895 495.537)" x="0" y="0" xml:space="preserve" class="cls-6"><tspan x="0" y="0">João Pedro</tspan></text>
+    <text transform="matrix(3.765 0 0 3.765 353.525 583.257)" x="0" y="0" xml:space="preserve" class="cls-7"><tspan x="0" y="0">Cybersecurity Manager</tspan></text>
+    <line x1="287.5" y1="514.529" x2="287.5" y2="566.99" class="cls-8"/>
+    <line x1="287.5" y1="567.104" x2="287.5" y2="659.604" class="cls-8"/>
+    <line x1="287.5" y1="567.5" x2="322.5" y2="567.5" class="cls-8"/>
+    <line x1="287.5" y1="659.5" x2="322.5" y2="659.5" class="cls-8"/>
+    <rect x="322.5" y="562.5" width="9" height="9" class="cls-9"/>
+    <rect x="322.5" y="654.5" width="9" height="9" class="cls-9"/>
+    <path d="M355.187 636.5 L473.813 636.5 C474.744 636.5 475.5 637.256 475.5 638.187 L475.5 681.813 C475.5 682.744 474.744 683.5 473.813 683.5 L355.187 683.5 C354.256 683.5 353.5 682.744 353.5 681.813 L353.5 638.187 C353.5 637.256 354.256 636.5 355.187 636.5 Z" class="cls-10"/>
+    <path d="M504.187 636.5 L622.813 636.5 C623.744 636.5 624.5 637.256 624.5 638.187 L624.5 681.813 C624.5 682.744 623.744 683.5 622.813 683.5 L504.187 683.5 C503.256 683.5 502.5 682.744 502.5 681.813 L502.5 638.187 C502.5 637.256 503.256 636.5 504.187 636.5 Z" class="cls-10"/>
+    <path d="M380.576 644.437 C376.553 644.437 372.695 646.035 369.851 648.879 C367.006 651.724 365.408 655.581 365.408 659.604 C365.417 663.009 366.57 666.312 368.683 668.981 C370.797 671.651 373.747 673.532 377.059 674.321 L377.122 672.831 L377.204 670.885 L376.864 670.962 C376.677 671.004 376.13 671.07 375.648 671.108 C374.007 671.237 372.734 670.505 371.931 668.969 C371.615 668.364 371.196 667.801 370.692 667.304 C370.274 666.891 369.958 666.51 369.991 666.457 C370.097 666.286 370.651 666.354 371.16 666.6 C371.432 666.732 371.852 667.087 372.092 667.389 C373.423 669.06 374.012 669.446 375.238 669.453 C375.688 669.456 376.303 669.386 376.603 669.299 C377.125 669.147 377.156 669.114 377.287 668.567 C377.363 668.252 377.551 667.808 377.705 667.581 C378.062 667.054 378.057 666.965 377.664 666.878 C376.301 666.574 375.077 666.195 374.465 665.886 C373.097 665.195 372.162 663.889 371.676 661.988 C371.073 659.629 371.291 657.977 372.434 656.255 L372.859 655.614 L372.727 654.742 C372.597 653.883 372.615 653.591 372.871 652.352 L373.001 651.728 L373.512 651.805 C374.446 651.945 375.121 652.205 375.98 652.755 L376.83 653.299 L377.788 653.099 C379.427 652.757 381.087 652.734 382.954 653.029 L384.59 653.286 L385.408 652.747 C386.258 652.188 387.01 651.902 387.938 651.787 L388.48 651.719 L388.668 652.546 C388.895 653.541 388.899 653.917 388.697 654.883 L388.542 655.621 L388.941 656.143 C389.843 657.323 390.159 658.759 389.928 660.613 C389.475 664.244 388.189 665.737 384.798 666.571 C384.08 666.747 383.461 666.924 383.422 666.963 C383.383 667.002 383.484 667.231 383.647 667.471 C384.146 668.206 384.207 668.619 384.266 671.689 L384.316 674.273 C387.578 673.442 390.472 671.551 392.541 668.895 C394.61 666.239 395.736 662.97 395.743 659.604 C395.743 655.581 394.145 651.724 391.3 648.879 C388.456 646.035 384.598 644.437 380.576 644.437 Z M380.769 674.757 C380.655 674.759 380.551 674.76 380.436 674.761 C380.483 674.765 380.529 674.768 380.576 674.771 C380.64 674.767 380.705 674.762 380.769 674.757 Z M380.769 674.757" class="cls-11"/>
+    <text transform="matrix(1.305 0 0 1.305 407.678 665.741)" x="0" y="0" xml:space="preserve" class="cls-12"><tspan x="0" y="0">GitHub</tspan></text>
+    <text transform="matrix(1.305 0 0 1.305 516.563 665.741)" x="0" y="0" xml:space="preserve" class="cls-12"><tspan x="0" y="0">About Me</tspan></text>
+    <polyline points="601.875,665.625 610.08,657.419 610.08,660.936 610.08,657.419 606.564,657.419" class="cls-8"/>
+    <circle cx="661.5" cy="661.522" r="10" class="cls-13"/>
+    <path d="M661.5 651.522 C656.167 657.122 656.167 665.922 661.5 671.522 C666.833 665.922 666.833 657.122 661.5 651.522" class="cls-13"/>
+    <line x1="651.5" y1="661.522" x2="671.5" y2="661.522" class="cls-13"/>
+    <text transform="matrix(1 0 0 1 677.5 665.842)" x="0" y="0" xml:space="preserve" class="cls-14"><tspan x="0" y="0">EN</tspan></text>
+  </g>
+  <g id="Content_About_Me" data-name="Content About Me">
+  </g>
+  <g id="Content_Techologies" data-name="Content Techologies">
+  </g>
+  <g id="Content_Projects" data-name="Content Projects">
+  </g>
+</svg>

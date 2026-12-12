@@ -1,0 +1,12 @@
+.agents/
+.aws/
+.codex/
+.env*
+.git/
+.npm-cache/
+.vercel/
+.vite/
+backups/
+dist/
+node_modules/
+References/
