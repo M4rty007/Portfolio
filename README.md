@@ -29,7 +29,7 @@ The visual identity combines monospace typography, a restrained dark palette, mu
 - Five dedicated sections: Home, About Me, Technologies, Projects and Contacts.
 - Terminal-inspired commands and navigation indicators.
 - Technology carousel with a selected item and contextual description.
-- Academic project showcase, featuring Wonda, a coastal navigation prototype for São Luís, Maranhão, Brazil.
+- Academic project showcase.
 - Language selector and direct contact links.
 
 ## `04 / Interface Preview`
